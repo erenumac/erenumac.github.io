@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eren Umaç — Bergama merkezli otomotiv ticareti ve tarım sektörüne ilgi duyan profesyonel profil.">
+  <meta name="theme-color" content="#101c2c">
+  <title>Eren Umaç | Otomotiv & Tarım</title>
+  <style>
+    :root{--navy:#101c2c;--navy2:#172b42;--gold:#c9a66b;--ink:#17202b;--muted:#667384;--paper:#f4f5f7;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--navy);color:#fff;padding:22px max(6vw,24px);display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.12em;font-size:15px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:26px;font-size:13px;color:#d9e0e8}nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(120deg,rgba(10,20,33,.97),rgba(22,43,66,.88)),radial-gradient(circle at 80% 20%,#53677c,transparent 42%);color:#fff;padding:100px max(8vw,24px) 110px;min-height:500px;display:flex;align-items:center}
+    .hero-inner{max-width:920px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+    h1{font-size:clamp(44px,8vw,82px);line-height:1.02;margin:20px 0 18px;letter-spacing:-.045em}
+    .hero p{font-size:18px;color:#d6dee7;max-width:620px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 21px;border-radius:3px;font-size:13px;font-weight:700;letter-spacing:.03em}
+    .primary{background:var(--gold);color:#101c2c}.secondary{border:1px solid #718094;color:#fff}
+    .wrap{max-width:1080px;margin:auto;padding:76px 26px}
+    .section-label{font-size:11px;letter-spacing:.2em;color:#9a7845;font-weight:800;text-transform:uppercase}
+    h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:12px 0 18px;color:var(--navy);letter-spacing:-.03em}
+    .intro{max-width:720px;color:var(--muted);font-size:17px}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px}
+    .card{background:#fff;padding:30px;border:1px solid #e6e9ed;min-height:190px}
+    .card .num{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.12em}
+    .card h3{color:var(--navy);font-size:21px;margin:12px 0 8px}.card p{color:var(--muted);margin:0;font-size:15px}
+    .statement{background:var(--navy2);color:#fff;padding:55px max(8vw,26px);text-align:center}
+    .statement p{font-size:clamp(21px,3vw,30px);max-width:800px;margin:auto;line-height:1.4;font-weight:500}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+    .contact p{color:var(--muted);max-width:570px}
+    footer{background:#0b1420;color:#aeb9c5;padding:24px max(6vw,24px);font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:650px){.top{align-items:flex-start;flex-direction:column}nav{gap:18px;flex-wrap:wrap}.hero{padding-top:76px;min-height:440px}.cards{grid-template-columns:1fr}.wrap{padding-top:58px;padding-bottom:58px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#anasayfa">EREN <span>UMAÇ</span></a>
+    <nav aria-label="Ana menü">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#alanlar">Çalışma Alanları</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-inner">
+        <div class="eyebrow">Bergama · İzmir</div>
+        <h1>EREN UMAÇ</h1>
+        <p>Otomotiv ticareti ve tarım sektörüne odaklanan; güveni, emeği ve uzun vadeli ilişkileri önemseyen kişisel profil.</p>
+        <div class="actions">
+          <a class="btn primary" href="#hakkimda">BENİ TANIYIN</a>
+          <a class="btn secondary" href="#iletisim">İLETİŞİM</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="hakkimda">
+      <div class="section-label">Hakkımda</div>
+      <h2>İşin temelinde güven, gelişimin temelinde emek.</h2>
+      <p class="intro">Ben Eren Umaç. Bergama ve İzmir çevresinde otomotiv ticareti ile tarım sektörüne ilgi duyuyor, bu alanlardaki çalışmaları ve yeni fırsatları takip ediyorum. İş yaparken açık iletişime, karşılıklı güvene ve verdiğim sözün arkasında durmaya önem veriyorum.</p>
+    </section>
+
+    <section class="wrap" id="alanlar" style="padding-top:0">
+      <div class="section-label">Odak Alanları</div>
+      <h2>İlgi duyduğum ve içinde bulunduğum alanlar</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01 / OTOMOTİV</div>
+          <h3>Otomotiv Ticareti</h3>
+          <p>Araç alım-satım süreçleri, araçların değerlendirilmesi ve müşteri ilişkileri odağında çalışmalar.</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / TARIM</div>
+          <h3>Tarım ve Traktör Sektörü</h3>
+          <p>Tarım makineleri, traktörler, saha çalışmaları ve sektörel tanıtım faaliyetlerine ilgi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <p>“Güven zamanla kazanılır; verilen söz, işin en önemli parçasıdır.”</p>
+    </section>
+
+    <section class="wrap" id="iletisim">
+      <div class="contact">
+        <div>
+          <div class="section-label">İletişim</div>
+          <h2>Tanışalım, iletişimde kalalım.</h2>
+          <p>İş birlikleri ve profesyonel iletişim için aşağıdaki bağlantı alanlarını kendi iletişim bilgilerinizle güncelleyebilirsiniz.</p>
+        </div>
+        <div class="actions">
+          <!-- Kendi herkese açık Instagram profil bağlantınızı buraya ekleyin -->
+          <a class="btn primary" href="https://www.instagram.com/erennumac/" target="_blank" rel="noopener">INSTAGRAM</a>
+          <!-- E-posta adresi eklenecekse mailto: bağlantısı kullanılabilir -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Eren Umaç</span>
+    <span>Kişisel tanıtım sayfası</span>
+  </footer>
+</body>
+</html>
